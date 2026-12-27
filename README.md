@@ -6,6 +6,7 @@ Practising leetcode everyday
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0015-3sum) |
 | [0054-spiral-matrix](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -53,6 +54,7 @@ Practising leetcode everyday
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0001-two-sum) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
