@@ -10,6 +10,7 @@ Practising leetcode everyday
 | [0015-3sum](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0015-3sum) |
 | [0054-spiral-matrix](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0845-longest-mountain-in-array](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1266-minimum-time-visiting-all-points](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/1266-minimum-time-visiting-all-points) |
@@ -55,6 +56,7 @@ Practising leetcode everyday
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0001-two-sum) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
