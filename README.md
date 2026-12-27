@@ -6,10 +6,12 @@ Practising leetcode everyday
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0015-3sum) |
 | [0845-longest-mountain-in-array](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0015-3sum) |
 | [0845-longest-mountain-in-array](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 ## Dynamic Programming
 |  |
@@ -19,4 +21,8 @@ Practising leetcode everyday
 |  |
 | ------- |
 | [0845-longest-mountain-in-array](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
+## Sorting
+|  |
+| ------- |
+| [0015-3sum](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0015-3sum) |
 <!---LeetCode Topics End-->
