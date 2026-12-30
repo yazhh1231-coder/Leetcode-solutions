@@ -22,6 +22,7 @@ Practising leetcode everyday
 | ------- |
 | [0015-3sum](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0015-3sum) |
 | [0845-longest-mountain-in-array](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
+| [0876-middle-of-the-linked-list](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Dynamic Programming
 |  |
@@ -77,4 +78,8 @@ Practising leetcode everyday
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0268-missing-number) |
+## Linked List
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
