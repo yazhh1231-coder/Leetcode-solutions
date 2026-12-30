@@ -21,6 +21,7 @@ Practising leetcode everyday
 |  |
 | ------- |
 | [0015-3sum](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0015-3sum) |
+| [0141-linked-list-cycle](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0845-longest-mountain-in-array](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [0876-middle-of-the-linked-list](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -62,6 +63,7 @@ Practising leetcode everyday
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0001-two-sum) |
+| [0141-linked-list-cycle](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0217-contains-duplicate](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -81,5 +83,10 @@ Practising leetcode everyday
 ## Linked List
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0876-middle-of-the-linked-list](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
