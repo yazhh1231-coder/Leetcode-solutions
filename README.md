@@ -84,6 +84,7 @@ Practising leetcode everyday
 ## Linked List
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0203-remove-linked-list-elements](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0203-remove-linked-list-elements) |
 | [0234-palindrome-linked-list](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0234-palindrome-linked-list) |
@@ -95,6 +96,7 @@ Practising leetcode everyday
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0203-remove-linked-list-elements](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0203-remove-linked-list-elements) |
 | [0234-palindrome-linked-list](https://github.com/yazhh1231-coder/Leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 ## Stack
